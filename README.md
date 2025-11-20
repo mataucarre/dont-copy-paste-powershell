@@ -42,7 +42,10 @@ Ce qui revient à faire :
 
 C'est l'un des principaux pièges utilisés par les attaquants pour exécuter du code malveillant.
 
-Ce script simule une fausse attaque informatique en affichant des messages trompeurs dans le terminal, puis télécharge et remplace le fond d’écran de l’utilisateur afin d’illustrer les risques liés à l’exécution de scripts non vérifiés.
+Ce script simule une fausse attaque informatique en affichant des messages trompeurs dans le terminal.
+
+Il télécharge et remplace le fond d’écran de l’utilisateur afin d’illustrer les risques liés à l’exécution de scripts non vérifiés.
+
 ------------------------------------------------------------------------
 
 ## Ce que doivent retenir les étudiants :
